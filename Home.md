@@ -16,3 +16,7 @@ http://m.alexa.baidu.com/t/#/readReport?id=a7992beda4a7f31dfb3e048548aed708&type
 ## 2.AI科技市场向外看（0416-0422）落实国家“东数西算”部署，四川加快建设天府数据中心集群；阿里云和VMware为企
 
 http://m.alexa.baidu.com/t/#/readReport?id=0534df6535bf4d78d1dea0efd8f4fadf&type=1
+
+## 3.竞争分析周报_2022年第9周_信管局规范APP下载行为，腾讯投资AR眼镜
+
+http://m.alexa.baidu.com/t/#/readReport?id=113c779d56fa7dd1b3a6c18086238321&type=1
